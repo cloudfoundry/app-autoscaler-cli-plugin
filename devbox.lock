@@ -273,41 +273,41 @@
         }
       }
     },
-    "golangci-lint@2.15.0": {
-      "last_modified": "2026-11-28T20:25:06Z",
-      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#golangci-lint",
+    "golangci-lint@2.16.0": {
+      "last_modified": "2026-12-10T05:00:50Z",
+      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#golangci-lint",
       "source": "devbox-search",
-      "version": "2.15.0",
+      "version": "2.16.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1kwgryilqhzwky8iw74cw6y3hi75xhd8-golangci-lint-2.15.0",
+              "path": "/nix/store/g5221kzp0qa4k0m3vbn1r95r7y008nak-golangci-lint-2.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1kwgryilqhzwky8iw74cw6y3hi75xhd8-golangci-lint-2.15.0"
+          "store_path": "/nix/store/g5221kzp0qa4k0m3vbn1r95r7y008nak-golangci-lint-2.16.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/35ibh3w3frjg2r6pjbp7p0z8kz9y7z8j-golangci-lint-2.15.0",
+              "path": "/nix/store/sa3kp8b6j1xykc9hz9ipn2qsixhl6g1h-golangci-lint-2.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/35ibh3w3frjg2r6pjbp7p0z8kz9y7z8j-golangci-lint-2.15.0"
+          "store_path": "/nix/store/sa3kp8b6j1xykc9hz9ipn2qsixhl6g1h-golangci-lint-2.16.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/3p6asfx18dd1s4kzc0apj0y862dy3shz-golangci-lint-2.15.0",
+              "path": "/nix/store/ivhlwbv3nkphpfq2bs7z7dqsnkia0ziy-golangci-lint-2.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/3p6asfx18dd1s4kzc0apj0y862dy3shz-golangci-lint-2.15.0"
+          "store_path": "/nix/store/ivhlwbv3nkphpfq2bs7z7dqsnkia0ziy-golangci-lint-2.16.0"
         }
       }
     },
