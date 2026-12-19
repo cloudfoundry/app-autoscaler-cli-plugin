@@ -8,7 +8,7 @@ require (
 	github.com/fatih/color v1.19.0
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/onsi/ginkgo/v2 v2.39.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.0
 )
 
 require (
