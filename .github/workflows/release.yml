@@ -31,7 +31,7 @@ jobs:
         with:
           enable-cache: 'true'
       - name: Make devbox shellenv available
-        uses: cloudfoundry/app-autoscaler/.github/actions/devbox-shellenv@4d48ed5cb2b391edbf4c93e0568001114b72cb9b # main
+        uses: cloudfoundry/app-autoscaler/.github/actions/devbox-shellenv@c268aa5a565651a9d80d159bfff4783f36e4cd0c # main
       - name: Build release
         run: |
           make SEMVER_PRERELEASE=release SEMVER_MAJOR_VERSION='${{ github.event.inputs.major_version }}' SEMVER_MINOR_VERSION='${{ github.event.inputs.minor_version }}' SEMVER_PATCH_VERSION='${{ github.event.inputs.patch_version }}'
